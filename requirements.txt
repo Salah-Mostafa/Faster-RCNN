@@ -1,0 +1,18 @@
+# Python 3.12 environment used for the Faster R-CNN project
+# PyTorch 2.6.0 + CUDA 12.4 (matching the project's existing environment)
+torch
+torchvision
+
+# Gradio dashboard and image processing
+gradio
+Pillow
+
+# Evaluation metrics (MeanAveragePrecision)
+torchmetrics
+pycocotools
+
+# Numerical dependency
+numpy
+
+# Visualization library
+matplotlib
