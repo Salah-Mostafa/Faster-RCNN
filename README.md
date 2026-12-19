@@ -144,7 +144,7 @@ faster-rcnn/
 ├── data/
 │   ├── datareader.py
 │   ├── datamodule.py
-│   └── transforms.py
+│   └── DataExploring.py
 │
 ├── models/
 │   ├── faster_rcnn.py
@@ -162,7 +162,8 @@ faster-rcnn/
 │   └── inference.py
 │
 ├── outputs/
-│
+│   └── test_predictions.png
+|
 ├── app.py
 ├── requirements.txt
 └── README.md
@@ -230,9 +231,9 @@ The Pascal VOC 2010 dataset must be downloaded separately and configured using `
 - Public deployment of the interactive dashboard.
 - Additional evaluation and error analysis.
 
-## Author
+## 👨‍💻 Author
 
-**Salah Mostafa**  
-Machine Learning & Vision Engineer
+***Salah Mostafa***  
+*Machine Learning & Vision Engineer*
 
 [GitHub](https://github.com/Salah-Mostafa)
